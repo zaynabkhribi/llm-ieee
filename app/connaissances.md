@@ -1,163 +1,129 @@
-# IEEE — Base de connaissances
+## Identité
 
-## Identité de l'IEEE
+IEEE signifie Institute of Electrical and Electronics Engineers.
 
-IEEE signifie *Institute of Electrical and Electronics Engineers*.
+L'IEEE est une association professionnelle technique à but non lucratif.
 
-L'IEEE est une association professionnelle technique internationale à but non lucratif.
+La mission de l'IEEE est de faire progresser la technologie au service de l'humanité.
 
-La mission de l'IEEE est de faire progresser la technologie au service de l'humanité (*Advancing Technology for Humanity*).
+L'IEEE se prononce en anglais « Eye triple E ».
 
-L'IEEE a été créée en 1963 à la suite de la fusion de l'AIEE et de l'IRE.
+Le siège social de l'IEEE est à New York et son centre des opérations à Piscataway, dans le New Jersey.
 
-L'AIEE (*American Institute of Electrical Engineers*) a été fondée en 1884.
+L'IEEE compte plus de 486 000 membres dans plus de 190 pays (chiffres de février 2025).
 
-L'IRE (*Institute of Radio Engineers*) a été fondée en 1912.
+## Histoire
 
-En février 2025, l'IEEE comptait plus de 486 000 membres répartis dans plus de 190 pays.
+L'IEEE est née en 1963 de la fusion de l'AIEE et de l'IRE.
 
-## Organisation géographique de l'IEEE
+L'AIEE, American Institute of Electrical Engineers, a été fondé en 1884.
 
-L'IEEE est organisée en 10 régions géographiques.
+L'IRE, Institute of Radio Engineers, a été fondé en 1912.
 
-La Tunisie appartient à la Région 8 de l'IEEE.
+## Organisation
 
-La Région 8 de l'IEEE couvre l'Europe, le Moyen-Orient et l'Afrique.
+L'IEEE est divisée en 10 régions géographiques.
 
-## Sociétés techniques de l'IEEE
+La Tunisie fait partie de la Région 8 de l'IEEE, qui couvre l'Europe, le Moyen-Orient et l'Afrique.
 
-L'IEEE compte 39 sociétés techniques spécialisées dans différents domaines scientifiques et technologiques.
+La Région 9 de l'IEEE couvre l'Amérique latine.
 
-L'IEEE Computer Society est la société technique spécialisée dans l'informatique et les technologies numériques.
+La Région 10 de l'IEEE couvre l'Asie et le Pacifique.
 
-L'IEEE Communications Society est la société technique spécialisée dans les télécommunications et les réseaux.
+Une section IEEE regroupe les membres d'une zone géographique.
 
-L'IEEE Power and Energy Society est la société technique spécialisée dans les systèmes électriques et l'énergie.
+Une branche étudiante (Student Branch) regroupe les membres IEEE d'un établissement universitaire.
 
-L'IEEE Robotics and Automation Society est la société technique spécialisée dans la robotique et l'automatisation.
+Un chapitre IEEE est une sous-unité d'une section rattachée à une société technique.
 
-## Structures locales de l'IEEE
+## Groupes
 
-Une IEEE Section est une structure géographique qui regroupe les membres IEEE d'une zone géographique.
+WIE (Women in Engineering) est le groupe de l'IEEE qui soutient les femmes dans l'ingénierie et les sciences.
 
-Une IEEE Student Branch est une structure universitaire qui regroupe les membres étudiants de l'IEEE au sein d'un établissement d'enseignement supérieur.
+IEEE Young Professionals accompagne les membres en début de carrière.
 
-## Women in Engineering (WIE)
+SIGHT (Special Interest Group on Humanitarian Technology) mène des projets de technologie humanitaire.
 
-WIE signifie *Women in Engineering*.
+IEEE-HKN (Eta Kappa Nu) est la société d'honneur de l'IEEE.
 
-WIE est une initiative de l'IEEE qui soutient et encourage les femmes dans les domaines de l'ingénierie, des sciences et des technologies.
+## Sociétés techniques
 
-## IEEE Young Professionals
+La Computer Society est la société de l'IEEE consacrée à l'informatique.
 
-IEEE Young Professionals est une communauté de l'IEEE destinée à accompagner les membres en début de carrière professionnelle.
+La Communications Society (ComSoc) est la société de l'IEEE consacrée aux télécommunications.
 
-## SIGHT
+La Power and Energy Society (PES) est la société de l'IEEE consacrée à l'énergie électrique.
 
-SIGHT signifie *Special Interest Group on Humanitarian Technology*.
+La Robotics and Automation Society (RAS) est la société de l'IEEE consacrée à la robotique et à l'automatisation.
 
-SIGHT est une initiative de l'IEEE qui encourage le développement de projets technologiques à impact humanitaire et social.
+L'Industry Applications Society (IAS) est la société de l'IEEE consacrée aux applications industrielles de l'électricité.
 
-## IEEE Xplore
+L'Industrial Electronics Society (IES) est la société de l'IEEE consacrée à l'électronique industrielle.
 
-IEEE Xplore est la bibliothèque numérique officielle de l'IEEE.
+La Signal Processing Society (SPS) est la société de l'IEEE consacrée au traitement du signal.
 
-IEEE Xplore contient plus de 5 millions de documents scientifiques et techniques.
+La Computational Intelligence Society (CIS) est la société de l'IEEE consacrée à l'intelligence computationnelle, dont les réseaux de neurones.
 
-IEEE Xplore donne accès à des articles scientifiques, des publications de conférences, des revues techniques et des normes.
+L'Engineering in Medicine and Biology Society (EMBS) est la société de l'IEEE consacrée au génie biomédical.
 
-## IEEE Spectrum
+L'Aerospace and Electronic Systems Society (AESS) est la société de l'IEEE consacrée aux systèmes aérospatiaux et électroniques.
+
+L'IEEE compte 39 sociétés techniques, chacune consacrée à un domaine.
+
+## Adhésion et grades
+
+Les principaux grades de membre IEEE sont Student Member, Graduate Student Member, Associate Member, Member, Senior Member et Fellow.
+
+On adhère à l'IEEE en ligne sur ieee.org, et les étudiants bénéficient d'un tarif réduit.
+
+Le grade de Senior Member demande en général dix ans d'expérience professionnelle, dont cinq ans de réalisations significatives.
+
+Fellow est un grade de distinction conféré par le conseil d'administration de l'IEEE à des membres aux réalisations exceptionnelles.
+
+La médaille d'honneur de l'IEEE (IEEE Medal of Honor) est la plus haute distinction de l'IEEE.
+
+## Publications et outils
+
+IEEE Xplore est la bibliothèque numérique de l'IEEE.
 
 IEEE Spectrum est le magazine phare de l'IEEE.
 
-IEEE Spectrum traite de l'actualité technologique, des innovations scientifiques et des évolutions de l'ingénierie.
+IEEE Access est une revue pluridisciplinaire en libre accès publiée par l'IEEE.
 
-## Normes techniques IEEE
+IEEE Collabratec est la plateforme en ligne de l'IEEE pour le réseautage et la collaboration.
 
-IEEE 802.11 est la norme technique qui définit les technologies des réseaux sans fil Wi-Fi.
+La bibliothèque IEEE Xplore contient plus de 5 millions de documents.
 
-IEEE 802.3 est la norme technique qui définit les technologies Ethernet utilisées dans les réseaux filaires.
+## Normes
 
-IEEE 754 est la norme technique qui définit les règles de l'arithmétique en virgule flottante.
+L'IEEE Standards Association (IEEE SA) est la branche de l'IEEE qui élabore les normes.
 
-## IEEEXtreme
+IEEE 802.11 est la famille de normes du Wi-Fi.
 
-IEEEXtreme est une compétition internationale de programmation organisée par l'IEEE.
+IEEE 802.3 est la norme d'Ethernet.
 
-IEEEXtreme est une compétition de programmation d'une durée de 24 heures.
+IEEE 754 est la norme du calcul en virgule flottante.
 
-IEEEXtreme est réservée aux membres étudiants de l'IEEE.
+IEEE 802.15 est la famille de normes des réseaux sans fil personnels.
 
-IEEEXtreme met les participants au défi de résoudre des problèmes algorithmiques et informatiques.
+## Activités
 
-## IEEE Day
+IEEEXtreme est un concours mondial de programmation de 24 heures, réservé aux membres étudiants de l'IEEE.
 
-IEEE Day est une célébration annuelle de la communauté IEEE.
+IEEE Day est célébré chaque année début octobre.
 
-IEEE Day est célébré chaque année au début du mois d'octobre.
+TryEngineering est le portail éducatif de l'IEEE pour faire découvrir l'ingénierie aux jeunes.
 
-IEEE Day met en valeur les contributions des membres IEEE au développement technologique et à la société.
-
-## IEEE Tunisie
+## IEEE en Tunisie
 
 La section IEEE Tunisie a été fondée en 2008.
 
-La section IEEE Tunisie appartient à la Région 8 de l'IEEE.
+Le site de la section IEEE Tunisie est ieee.tn.
 
-Le site officiel de la section IEEE Tunisie est https://ieee.tn.
+TSYP (Tunisian Students and Young Professionals Congress) est le congrès annuel des étudiants et jeunes professionnels de l'IEEE en Tunisie.
 
 La section IEEE Tunisie compte plus de 50 branches étudiantes.
 
-## IEEE Student Branches en Tunisie
+La 13e édition du congrès TSYP a eu lieu du 22 au 24 décembre 2025 à Yasmine Hammamet.
 
-Une IEEE Student Branch en Tunisie est une structure universitaire qui permet aux étudiants membres de l'IEEE de participer aux activités de la communauté IEEE.
-
-Les branches étudiantes IEEE en Tunisie organisent des formations et des ateliers techniques.
-
-Les branches étudiantes IEEE en Tunisie organisent des événements scientifiques et technologiques.
-
-Les branches étudiantes IEEE en Tunisie permettent aux étudiants de participer à des compétitions nationales et internationales.
-
-Les branches étudiantes IEEE en Tunisie contribuent au développement des compétences techniques, du leadership et du travail en équipe des étudiants.
-
-## TSYP
-
-TSYP signifie *Tunisian Students and Young Professionals Congress*.
-
-TSYP est le congrès annuel des étudiants et jeunes professionnels de la communauté IEEE en Tunisie.
-
-TSYP rassemble des membres de différentes branches étudiantes IEEE ainsi que des jeunes professionnels en Tunisie.
-
-TSYP constitue une occasion de développer les compétences techniques et personnelles des participants.
-
-TSYP favorise les échanges et la collaboration entre les branches étudiantes IEEE en Tunisie.
-
-TSYP comprend des conférences, des formations, des compétitions et des activités de networking.
-
-## TSYP 13
-
-La 13e édition du congrès TSYP s'est déroulée du 22 au 24 décembre 2025.
-
-Le TSYP 13 a eu lieu à Yasmine Hammamet, en Tunisie.
-
-## TSYP 14
-
-La 14e édition du congrès TSYP était prévue les 14 et 15 décembre 2026.
-
-Le TSYP 14 était prévu à Yasmine Hammamet, en Tunisie.
-
-La branche étudiante IEEE INSAT était désignée comme branche hôte du TSYP 14.
-
-## Glossaire IEEE
-
-AIEE signifie *American Institute of Electrical Engineers*.
-
-IRE signifie *Institute of Radio Engineers*.
-
-WIE signifie *Women in Engineering*.
-
-SIGHT signifie *Special Interest Group on Humanitarian Technology*.
-
-TSYP signifie *Tunisian Students and Young Professionals Congress*.
-
-IEEE Xplore désigne la bibliothèque numérique de l'IEEE.
+La 14e édition du congrès TSYP était prévue les 14 et 15 décembre 2026 à Yasmine Hammamet, avec la branche étudiante IEEE INSAT comme hôte.
