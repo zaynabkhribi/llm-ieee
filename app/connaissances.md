@@ -1,129 +1,163 @@
-# Connaissances de l'assistant de Polytechnique Sousse
+# IEEE — Base de connaissances
 
-> Source : pages publiques de www.polytecsousse.tn, consultées le 13 novembre 2026. À faire valider par l'école.
-> Règles du fichier : un titre « ## » par thème, un paragraphe par information, une ligne vide entre deux paragraphes.
-> Les lignes qui commencent par « > » sont des notes : elles ne sont pas données à l'assistant.
+## Identité de l'IEEE
 
-## Identité et contact
+IEEE signifie *Institute of Electrical and Electronics Engineers*.
 
-Polytechnique Sousse, ou École Polytechnique de Sousse (EPS), est un établissement privé d'enseignement supérieur situé à Sousse, en Tunisie. Elle forme des ingénieurs et des architectes, et propose aussi un cycle préparatoire et des licences.
+L'IEEE est une association professionnelle technique internationale à but non lucratif.
 
-L'école se trouve Route Ceinture Sahloul, Entrée Kalaa Sghira, 4021 Sousse, Tunisie.
+La mission de l'IEEE est de faire progresser la technologie au service de l'humanité (*Advancing Technology for Humanity*).
 
-Le service admission et commercial répond au (+216) 73 277 877, au (+216) 99 277 877 et au (+216) 96 277 877.
+L'IEEE a été créée en 1963 à la suite de la fusion de l'AIEE et de l'IRE.
 
-L'adresse e-mail de l'école est contact@polytecsousse.tn.
+L'AIEE (*American Institute of Electrical Engineers*) a été fondée en 1884.
 
-Le site officiel est www.polytecsousse.tn.
+L'IRE (*Institute of Radio Engineers*) a été fondée en 1912.
 
-Polytechnique Sousse est une institution agréée par l'État, sous le numéro d'agrément 02-2009.
+En février 2025, l'IEEE comptait plus de 486 000 membres répartis dans plus de 190 pays.
 
-Polytechnique Sousse regroupe Poly École d'ingénieurs, Poly Digital School, Poly Préparatoire, Poly Architecture et le centre Poly Formation & Certification (POLYFC). L'Estim Business School partage le même campus.
+## Organisation géographique de l'IEEE
 
-L'Estim Business School est l'école de commerce installée sur le même campus. Elle enseigne le management, la finance, le marketing et la comptabilité. Son site est www.estim.tn.
+L'IEEE est organisée en 10 régions géographiques.
 
-## Formations
+La Tunisie appartient à la Région 8 de l'IEEE.
 
-Le cycle ingénieur propose le Génie Informatique, le Génie Biotechnologique, le Génie Civil, le Génie Électrique et Automatique et le Génie Électromécanique. La page de l'école d'ingénieurs cite aussi le Génie Mécanique et le Génie Mathématiques appliquées.
+La Région 8 de l'IEEE couvre l'Europe, le Moyen-Orient et l'Afrique.
 
-Le Génie Informatique propose cinq parcours : Génie Logiciel, Data Science & IA, Business Intelligence, Cybersécurité et Internet of Things (IoT).
+## Sociétés techniques de l'IEEE
 
-En Génie Informatique, les semestres S1, S2 et S3 forment un tronc commun. L'étudiant choisit sa spécialité au semestre S4, en deuxième année.
+L'IEEE compte 39 sociétés techniques spécialisées dans différents domaines scientifiques et technologiques.
 
-La première année du cycle ingénieur est ouverte, sur dossier, aux titulaires d'un Bac+2 ou d'un Bac+3 : cycle préparatoire, concours national validé, licence, maîtrise ou équivalent.
+L'IEEE Computer Society est la société technique spécialisée dans l'informatique et les technologies numériques.
 
-Les étudiants ayant validé au minimum un Master 1 peuvent s'inscrire directement en deuxième année du cycle ingénieur.
+L'IEEE Communications Society est la société technique spécialisée dans les télécommunications et les réseaux.
 
-Poly Digital School est l'école de Polytechnique Sousse dédiée au numérique : données, cybersécurité et Business Intelligence. Elle propose une préparatoire TIC, des licences et le cycle ingénieur en Génie Informatique.
+L'IEEE Power and Energy Society est la société technique spécialisée dans les systèmes électriques et l'énergie.
 
-Un nouveau bachelier scientifique peut intégrer Poly Digital School en Prépa TIC ou en licence, par exemple en Business Intelligence ou en Génie Logiciel. Il peut aussi choisir le cycle préparatoire ou l'architecture.
+L'IEEE Robotics and Automation Society est la société technique spécialisée dans la robotique et l'automatisation.
 
-L'école propose les licences Génie Logiciel et Système d'Information, Business Intelligence, Big Data et Analyse des Données, Réseaux et Cybersécurité, et Bioressources et Économie Circulaire. Le site cite aussi les licences ECVI et ARI.
+## Structures locales de l'IEEE
 
-Le cycle préparatoire dure deux ans et l'accès se fait sur dossier. Trois formules existent : préparatoire intégrée, préparatoire TIC et préparatoire classique.
+Une IEEE Section est une structure géographique qui regroupe les membres IEEE d'une zone géographique.
 
-La formation en architecture dure six ans. Elle est ouverte aux bacheliers, sur dossier. L'École d'Architecture est agréée par l'État depuis le 12 juin 2014.
+Une IEEE Student Branch est une structure universitaire qui regroupe les membres étudiants de l'IEEE au sein d'un établissement d'enseignement supérieur.
 
-Les études d'architecture combinent cours théoriques, ateliers, projets personnels, voyages d'études, stages et séminaires. En sixième année, l'étudiant effectue un stage en bureau d'études ou d'urbanisme.
+## Women in Engineering (WIE)
 
-Les diplômés en architecture peuvent s'inscrire à l'Ordre des Architectes de Tunisie (OAT). Ils deviennent architectes, cadres dans des institutions publiques, enseignants du supérieur ou architectes paysagistes.
+WIE signifie *Women in Engineering*.
 
-## Accréditation
+WIE est une initiative de l'IEEE qui soutient et encourage les femmes dans les domaines de l'ingénierie, des sciences et des technologies.
 
-Polytechnique Sousse détient l'accréditation EUR-ACE, un label européen de qualité des formations d'ingénieur géré par l'ENAEE. L'école l'a obtenue par la Commission des Titres d'Ingénieur (CTI).
+## IEEE Young Professionals
 
-Le label EUR-ACE apporte une reconnaissance internationale du diplôme d'ingénieur. Il facilite la mobilité académique et professionnelle, notamment en Europe, et atteste que la formation respecte les standards internationaux.
+IEEE Young Professionals est une communauté de l'IEEE destinée à accompagner les membres en début de carrière professionnelle.
 
-## Frais de scolarité 2026/2027
+## SIGHT
 
-Pour l'année 2026/2027, le cycle préparatoire coûte 6 950 DT par an pour un étudiant tunisien, en trois tranches de 2 850, 2 450 et 1 650 DT.
+SIGHT signifie *Special Interest Group on Humanitarian Technology*.
 
-Pour l'année 2026/2027, le cycle ingénieur coûte 7 849 DT par an pour un étudiant tunisien, en trois tranches de 3 250, 2 700 et 1 899 DT.
+SIGHT est une initiative de l'IEEE qui encourage le développement de projets technologiques à impact humanitaire et social.
 
-Pour l'année 2026/2027, la licence coûte 6 629 DT par an pour un étudiant tunisien, en trois tranches de 2 750, 2 500 et 1 379 DT.
+## IEEE Xplore
 
-Pour l'année 2026/2027, les frais d'architecture pour un étudiant tunisien vont de 6 987 DT en première année à 8 100 DT en sixième année : 7 240 DT en 2e, 7 460 DT en 3e, 7 670 DT en 4e et 7 880 DT en 5e année.
+IEEE Xplore est la bibliothèque numérique officielle de l'IEEE.
 
-Pour l'année 2026/2027, un étudiant international paie 2 889 € par an en cycle préparatoire ou en licence, 3 210 € par an en cycle ingénieur, et de 3 638 € à 4 708 € par an en architecture selon l'année.
+IEEE Xplore contient plus de 5 millions de documents scientifiques et techniques.
 
-Les frais de dossier s'élèvent à 350 DT pour les étudiants tunisiens et à 120 € pour les étudiants internationaux. Ils sont à payer dès l'inscription et ne sont pas remboursables.
+IEEE Xplore donne accès à des articles scientifiques, des publications de conférences, des revues techniques et des normes.
 
-Les frais se règlent en trois tranches : la première à l'inscription, la deuxième avant le 31 décembre et la troisième avant le 31 mars. Une tranche n'est payable qu'une fois la précédente soldée.
+## IEEE Spectrum
 
-Le paiement intégral des frais d'inscription donne droit à une réduction de 6 %.
+IEEE Spectrum est le magazine phare de l'IEEE.
 
-Les frais se paient en espèces, par carte sur terminal (TPE), par chèque à l'ordre du Groupe de Formation et d'Ingénierie, ou par virement bancaire. Les coordonnées bancaires figurent sur la page « Frais d'inscription » du site.
+IEEE Spectrum traite de l'actualité technologique, des innovations scientifiques et des évolutions de l'ingénierie.
 
-L'école n'effectue aucun remboursement, et en cas d'abandon en cours d'année, tout semestre commencé reste dû.
+## Normes techniques IEEE
 
-Les étudiants internationaux bénéficient d'un pack gratuit : l'examen DELF pour le cycle ingénieur, deux certifications pendant le cycle et une assurance maladie.
+IEEE 802.11 est la norme technique qui définit les technologies des réseaux sans fil Wi-Fi.
 
-La page des frais du site ne mentionne aucune bourse. Pour savoir si une aide existe, contactez le service admission au (+216) 73 277 877 ou par e-mail à contact@polytecsousse.tn.
+IEEE 802.3 est la norme technique qui définit les technologies Ethernet utilisées dans les réseaux filaires.
 
-## Campus, laboratoires et certifications
+IEEE 754 est la norme technique qui définit les règles de l'arithmétique en virgule flottante.
 
-Le campus s'étend sur plus de 10 000 m², sur quatre étages répartis par spécialité, et peut accueillir plus de 3 000 étudiants. Il comprend des amphithéâtres, des salles informatiques, des laboratoires de langues et une grande cafétéria.
+## IEEEXtreme
 
-L'école annonce plus de 40 laboratoires. Le site présente notamment le labo MSIG de mécanique des sols, le labo électromécanique, le labo informatique, le labo Télécom & Réseau, le labo BIO, le labo de Bourse et le centre Pearson VUE.
+IEEEXtreme est une compétition internationale de programmation organisée par l'IEEE.
 
-Le labo de Bourse est une salle de marchés équipée de matériel et de logiciels qui permettent le trading financier en temps réel, avec les plateformes MetaTrader et TeleTrade.
+IEEEXtreme est une compétition de programmation d'une durée de 24 heures.
 
-L'école abrite un centre de test international Pearson VUE, où l'on passe des examens de certification en informatique, en intelligence artificielle et en finance.
+IEEEXtreme est réservée aux membres étudiants de l'IEEE.
 
-Le centre POLYFC prépare à des certifications telles que Microsoft, Cisco, Oracle, AWS, Huawei, Fortinet, IBM, PMI, CISSP, ISO 27001, ICDL, Autodesk, SolidWorks et Siemens, ainsi qu'au TOEIC et au DELF.
+IEEEXtreme met les participants au défi de résoudre des problèmes algorithmiques et informatiques.
 
-L'école a des partenariats avec des organismes de langues qui permettent de passer les certifications DELF, DALF, TOEIC et TOEFL. Elle organise aussi des sessions TEF, TEF Canada et TEFAQ.
+## IEEE Day
 
-Pour les étudiants tunisiens, un examen DELF est inclus dans les frais du cycle ingénieur.
+IEEE Day est une célébration annuelle de la communauté IEEE.
 
-## Vie étudiante
+IEEE Day est célébré chaque année au début du mois d'octobre.
 
-Les clubs de l'école comprennent notamment IEEE EPS, Enactus, Polyrobots, Microsoft Polytechnique Club, Google Club EPS, ACM EPS, PolySecurinets, ARSII, PolyBio, Poly Nations, Poly Auto, Tunivisions EPS, le Croissant Rouge, la radio CRIPES, le club E-Sports et le Poly ESTIM Sport Club.
+IEEE Day met en valeur les contributions des membres IEEE au développement technologique et à la société.
 
-Le Club Polyrobots est le club de robotique, et PolySecurinets est le club de cybersécurité. On trouve aussi IEEE EPS, ACM EPS, le Google Club EPS et le Microsoft Polytechnique Club pour l'informatique.
+## IEEE Tunisie
 
-Les clubs sont regroupés en quatre domaines : Sciences & Technologies, Management & Entreprises, Cultures & Langues, et Art & Sport. La vie associative repose sur des événements, des formations, des projets et des concours.
+La section IEEE Tunisie a été fondée en 2008.
 
-Le projet socio-culturel (PSC) est un module intégré au cursus, lancé pendant l'année 2015-2016. Les étudiants y mènent un projet associatif ou culturel avec des partenaires comme des associations, des écoles primaires ou des hôpitaux.
+La section IEEE Tunisie appartient à la Région 8 de l'IEEE.
 
-Les projets socio-culturels sont évalués par des experts lors d'un bal des projets socioculturels organisé par l'école. Selon le site, 82 projets ont été réalisés au cours des deux premières années.
+Le site officiel de la section IEEE Tunisie est https://ieee.tn.
 
-L'incubateur GFI accompagne les étudiants, les jeunes diplômés et les anciens qui veulent créer une start-up, surtout en technologie et en ingénierie. Il offre un mentorat personnalisé, des formations, des espaces de travail équipés et l'accès à un réseau de partenaires industriels et d'investisseurs.
+La section IEEE Tunisie compte plus de 50 branches étudiantes.
 
-Les demandes de documents, de stage et de projet de fin d'études (PFE) se font en ligne, depuis la rubrique « Vie Étudiante » du site.
+## IEEE Student Branches en Tunisie
 
-Les espaces numériques des étudiants, des enseignants et des parents sont accessibles à l'adresse polysys.polytecsousse.tn/espace.
+Une IEEE Student Branch en Tunisie est une structure universitaire qui permet aux étudiants membres de l'IEEE de participer aux activités de la communauté IEEE.
 
-## International
+Les branches étudiantes IEEE en Tunisie organisent des formations et des ateliers techniques.
 
-L'école propose des doubles diplômes, des semestres d'échange dans des universités partenaires et des stages à l'étranger, notamment par le programme d'échange d'AIESEC. Elle participe aussi à des appels Erasmus.
+Les branches étudiantes IEEE en Tunisie organisent des événements scientifiques et technologiques.
 
-Le site cite parmi les partenaires internationaux CY Tech, l'UTT, l'Université de Sherbrooke, ESIGETEL, EFREI, Polytech Montpellier, Polytechnique Montréal et l'université turque Fatih Sultan Mehmet. L'école annonce plus de 100 partenariats académiques et professionnels.
+Les branches étudiantes IEEE en Tunisie permettent aux étudiants de participer à des compétitions nationales et internationales.
 
-## Chiffres clés
+Les branches étudiantes IEEE en Tunisie contribuent au développement des compétences techniques, du leadership et du travail en équipe des étudiants.
 
-Le site annonce environ 3 000 diplômés, 250 enseignants-chercheurs, 400 projets socioculturels et plus de 40 laboratoires.
+## TSYP
 
-## Inscription
+TSYP signifie *Tunisian Students and Young Professionals Congress*.
 
-La pré-inscription se fait en ligne sur www.polytecsousse.tn, rubrique « Admission ». Vous indiquez vos coordonnées, votre niveau d'études, votre spécialité, votre établissement et la formation souhaitée, puis vous validez.
+TSYP est le congrès annuel des étudiants et jeunes professionnels de la communauté IEEE en Tunisie.
+
+TSYP rassemble des membres de différentes branches étudiantes IEEE ainsi que des jeunes professionnels en Tunisie.
+
+TSYP constitue une occasion de développer les compétences techniques et personnelles des participants.
+
+TSYP favorise les échanges et la collaboration entre les branches étudiantes IEEE en Tunisie.
+
+TSYP comprend des conférences, des formations, des compétitions et des activités de networking.
+
+## TSYP 13
+
+La 13e édition du congrès TSYP s'est déroulée du 22 au 24 décembre 2025.
+
+Le TSYP 13 a eu lieu à Yasmine Hammamet, en Tunisie.
+
+## TSYP 14
+
+La 14e édition du congrès TSYP était prévue les 14 et 15 décembre 2026.
+
+Le TSYP 14 était prévu à Yasmine Hammamet, en Tunisie.
+
+La branche étudiante IEEE INSAT était désignée comme branche hôte du TSYP 14.
+
+## Glossaire IEEE
+
+AIEE signifie *American Institute of Electrical Engineers*.
+
+IRE signifie *Institute of Radio Engineers*.
+
+WIE signifie *Women in Engineering*.
+
+SIGHT signifie *Special Interest Group on Humanitarian Technology*.
+
+TSYP signifie *Tunisian Students and Young Professionals Congress*.
+
+IEEE Xplore désigne la bibliothèque numérique de l'IEEE.
