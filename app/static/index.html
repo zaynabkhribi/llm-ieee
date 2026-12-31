@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LLM Lab 5DS </title>
+<title>Assistant de l'IEEE </title>
 <style>
-  :root { color-scheme: light dark; --bord: #8884; --accent: #2563eb; }
+  :root { color-scheme: light dark; --bord: #8884; --accent: #00629b; }
   * { box-sizing: border-box; }
   body { margin: 0; font: 16px/1.5 system-ui, sans-serif; display: flex; flex-direction: column; height: 100vh; }
   header { padding: 12px 16px; border-bottom: 1px solid var(--bord); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
@@ -28,7 +28,7 @@
 </head>
 <body>
 <header>
-  <h1> ChatBOT Polytech Abdallah Khemais</h1>
+  <h1><small>tout sur l'IEEE</small></h1>
   <span id="etat">connexion…</span>
   <input id="code" type="password" placeholder="Code d'accès" autocomplete="off">
 </header>
@@ -115,6 +115,7 @@ form.addEventListener('submit', async (e) => {
 question.addEventListener('keydown', (e) => {
   if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); }
 });
+bulle('assistant', "Bonjour ! Je réponds à vos questions sur l'IEEE. Saisissez votre code d'accès en haut à droite, puis posez votre question.");
 etat(); setInterval(etat, 15000);
 </script>
 </body>
