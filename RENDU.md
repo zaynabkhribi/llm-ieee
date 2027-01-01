@@ -7,3 +7,12 @@ Empreinte SHA-256 de mon modèle v2 :
 <img width="959" height="275" alt="image" src="https://github.com/user-attachments/assets/3a4038c0-aaa2-430a-a960-77457c1623fa" />
 
 <img width="959" height="476" alt="image" src="https://github.com/user-attachments/assets/38b23a3c-1198-488c-b40f-bb35ae95a39d" />
+Réponse signée v1 :
+
+<img width="959" height="476" alt="image" src="https://github.com/user-attachments/assets/73ea5d45-ffb2-4a18-917a-1a2bf0e476d0" />
+
+Réponse signée v2 :
+
+<img width="958" height="476" alt="image" src="https://github.com/user-attachments/assets/462bdb70-9e9c-489f-abdb-f307ffa0df2d" />
+
+Après un commit sans toucher à deploy/modele.env, le modèle en service était :
