@@ -1,122 +1,881 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Assistant de l'IEEE </title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+<title>IEEE Assistant | Your Knowledge Hub</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 <style>
-  :root { color-scheme: light dark; --bord: #8884; --accent: #00629b; }
-  * { box-sizing: border-box; }
-  body { margin: 0; font: 16px/1.5 system-ui, sans-serif; display: flex; flex-direction: column; height: 100vh; }
-  header { padding: 12px 16px; border-bottom: 1px solid var(--bord); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; background: #00629b; color: #fff; }
-  header h1 { font-size: 18px; margin: 0; flex: 1; }
-  #etat { font-size: 13px; opacity: .8; }
-  #code { width: 150px; }
-  main { flex: 1; overflow-y: auto; padding: 16px; max-width: 800px; width: 100%; margin: 0 auto; }
-  .msg { padding: 10px 14px; border-radius: 12px; margin: 8px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
-  .user { background: var(--accent); color: #fff; margin-left: 15%; }
-  .assistant { border: 1px solid var(--bord); margin-right: 15%; }
-  .mesure { font-size: 12px; opacity: .7; margin: -4px 0 8px 4px; }
-  .sources { font-size: 12px; opacity: .85; margin: -4px 0 8px 4px; }
-  .sources span { border-bottom: 1px dotted currentColor; cursor: help; margin-right: 10px; }
-  form { display: flex; gap: 8px; padding: 12px 16px; border-top: 1px solid var(--bord); max-width: 800px; width: 100%; margin: 0 auto; }
-  textarea, input { font: inherit; padding: 8px 10px; border: 1px solid var(--bord); border-radius: 8px; background: transparent; color: inherit; }
-  textarea { flex: 1; resize: none; height: 46px; }
-  button { font: inherit; padding: 8px 16px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; cursor: pointer; }
-  button:disabled { opacity: .5; cursor: default; }
+:root {
+  --bg: #071426;
+  --sidebar: #0a1b30;
+  --surface: #10243b;
+  --surface2: #142b45;
+  --border: rgba(255,255,255,.08);
+  --text: #edf5ff;
+  --muted: #8fa5bd;
+  --blue: #008acb;
+  --cyan: #38c6e8;
+  --accent: #0075b9;
+  --user: #123d60;
+  --green: #36d399;
+  --shadow: 0 15px 50px rgba(0,0,0,.18);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+}
+
+button, textarea, input { font: inherit; }
+
+.app {
+  display: flex;
+  height: 100%;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  width: 270px;
+  flex-shrink: 0;
+  background: var(--sidebar);
+  border-right: 1px solid var(--border);
+  padding: 26px 19px;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 38px;
+}
+
+.brand-logo {
+  width: 46px;
+  height: 46px;
+  background: linear-gradient(135deg,#0075b9,#38c6e8);
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 22px;
+  box-shadow: 0 5px 22px #008acb40;
+}
+
+.brand h2 {
+  font-family: 'Outfit',sans-serif;
+  font-size: 19px;
+  margin: 0;
+  letter-spacing: -.5px;
+}
+
+.brand p {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.side-label {
+  color: #607a95;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+  margin: 0 0 13px 10px;
+}
+
+.side-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.side-item.active {
+  background: #0876b522;
+  color: #61c8f0;
+  border: 1px solid #0876b530;
+}
+
+.side-item i {
+  width: 18px;
+  text-align: center;
+}
+
+.side-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 22px 0;
+}
+
+.side-card {
+  margin-top: auto;
+  background: linear-gradient(145deg,#0d3150,#10243b);
+  border: 1px solid #38c6e825;
+  border-radius: 14px;
+  padding: 17px;
+}
+
+.side-card i {
+  color: var(--cyan);
+  font-size: 19px;
+}
+
+.side-card h3 {
+  font: 600 14px 'Outfit',sans-serif;
+  margin: 12px 0 6px;
+}
+
+.side-card p {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.side-footer {
+  margin-top: 20px;
+  color: #58718c;
+  font-size: 11px;
+  text-align: center;
+}
+
+/* MAIN */
+
+.main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background:
+    radial-gradient(ellipse at 75% 0%,#0876b510,transparent 40%),
+    var(--bg);
+}
+
+.topbar {
+  min-height: 76px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 35px;
+  gap: 15px;
+  background: #071426dd;
+  backdrop-filter: blur(15px);
+}
+
+.top-title h1 {
+  font: 600 17px 'Outfit',sans-serif;
+  margin: 0;
+}
+
+.top-title p {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 11px;
+  max-width: 270px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #e5a93c;
+  box-shadow: 0 0 10px #e5a93c80;
+  flex-shrink: 0;
+}
+
+.status-dot.online {
+  background: var(--green);
+  box-shadow: 0 0 10px #36d39980;
+}
+
+.code-input {
+  width: 145px;
+  padding: 9px 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  outline: none;
+  color: var(--text);
+  font-size: 12px;
+  transition: .2s;
+}
+
+.code-input:focus {
+  border-color: var(--cyan);
+}
+
+.icon-button {
+  width: 37px;
+  height: 37px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.icon-button:hover {
+  color: var(--cyan);
+  border-color: var(--cyan);
+}
+
+/* CHAT */
+
+.chat {
+  flex: 1;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  padding: 35px 20px 25px;
+}
+
+.chat-inner {
+  max-width: 820px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.welcome {
+  text-align: center;
+  padding: 70px 20px 35px;
+}
+
+.welcome-logo {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 25px;
+  border-radius: 24px;
+  display: grid;
+  place-items: center;
+  font-size: 34px;
+  color: white;
+  background: linear-gradient(135deg,#00629b,#26b9e0);
+  box-shadow: 0 10px 40px #008acb40;
+}
+
+.welcome h2 {
+  font: 700 clamp(25px,4vw,36px) 'Outfit',sans-serif;
+  letter-spacing: -1px;
+  margin: 0 0 12px;
+}
+
+.welcome h2 span {
+  background: linear-gradient(90deg,#36bce8,#76ddf4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.welcome > p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 460px;
+  margin: auto;
+}
+
+.suggestions {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+  max-width: 610px;
+  margin: 30px auto 0;
+  text-align: left;
+}
+
+.suggestion {
+  padding: 16px;
+  border: 1px solid var(--border);
+  background: #10243b80;
+  border-radius: 13px;
+  color: var(--text);
+  cursor: pointer;
+  transition: .2s;
+}
+
+.suggestion:hover {
+  background: var(--surface2);
+  border-color: #38c6e860;
+  transform: translateY(-2px);
+}
+
+.suggestion i {
+  color: var(--cyan);
+  margin-bottom: 12px;
+  display: block;
+  font-size: 16px;
+}
+
+.suggestion strong {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.suggestion small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* MESSAGES */
+
+.msg {
+  padding: 14px 18px;
+  border-radius: 15px;
+  margin: 18px 0;
+  max-width: 85%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.75;
+  font-size: 14px;
+  animation: appear .25s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.user {
+  margin-left: auto;
+  background: linear-gradient(135deg,#12466d,#15537d);
+  border: 1px solid #38c6e825;
+  border-bottom-right-radius: 4px;
+}
+
+.assistant {
+  margin-right: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-bottom-left-radius: 4px;
+}
+
+.msg::selection { background: #0075b9; }
+
+.mesure {
+  font-size: 10px;
+  color: #728ca6;
+  margin: -10px 0 15px 5px;
+}
+
+.sources {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 10px;
+  margin: -7px 0 15px 5px;
+}
+
+.sources span {
+  padding: 5px 9px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--surface);
+  cursor: help;
+  color: #6dc9e9;
+}
+
+/* INPUT */
+
+.input-area {
+  padding: 15px 20px 20px;
+  border-top: 1px solid var(--border);
+  background: #071426eF;
+}
+
+.input-inner {
+  max-width: 820px;
+  margin: auto;
+}
+
+.input-box {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  padding: 10px 11px 10px 18px;
+  background: var(--surface);
+  border: 1px solid #ffffff16;
+  border-radius: 17px;
+  transition: .2s;
+  box-shadow: var(--shadow);
+}
+
+.input-box:focus-within {
+  border-color: #38c6e870;
+  box-shadow: 0 0 0 3px #38c6e80c;
+}
+
+textarea {
+  flex: 1;
+  resize: none;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 14px;
+  min-height: 30px;
+  max-height: 130px;
+  padding: 7px 0;
+  line-height: 1.5;
+}
+
+textarea::placeholder {
+  color: #7189a2;
+}
+
+.send {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 11px;
+  background: linear-gradient(135deg,#0075b9,#24b7df);
+  color: white;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.send:hover {
+  transform: scale(1.06);
+  box-shadow: 0 4px 15px #008acb60;
+}
+
+.send:disabled {
+  opacity: .4;
+  cursor: default;
+  transform: none;
+}
+
+.disclaimer {
+  color: #617b96;
+  font-size: 10px;
+  text-align: center;
+  margin-top: 12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:750px) {
+  .sidebar { display: none; }
+  .topbar { padding: 0 15px; min-height: 68px; }
+  .top-title p { display: none; }
+  .top-actions { gap: 8px; }
+  .status { max-width: 110px; font-size: 10px; }
+  .code-input { width: 110px; }
+  .chat { padding: 15px 13px; }
+  .welcome { padding-top: 45px; }
+  .suggestions { grid-template-columns: 1fr; }
+  .msg { max-width: 94%; font-size: 13px; }
+  .input-area { padding: 12px; }
+}
+
+@media(max-width:380px) {
+  .status { display: none; }
+}
 </style>
 </head>
+
 <body>
-<header>
-  <h1>Assistant IEEE <small>tout sur l'IEEE</small></h1>
-  <span id="etat">connexion…</span>
-  <input id="code" type="password" placeholder="Code d'accès" autocomplete="off">
-</header>
-<main id="fil"></main>
-<form id="saisie">
-  <textarea id="question" placeholder="Posez une question…" required></textarea>
-  <button id="envoyer">Envoyer</button>
-</form>
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">
+        <i class="fa-solid fa-microchip"></i>
+      </div>
+      <div>
+        <h2>IEEE Assistant</h2>
+        <p>Knowledge Hub</p>
+      </div>
+    </div>
+
+    <div class="side-label">Navigation</div>
+
+    <div class="side-item active">
+      <i class="fa-solid fa-comments"></i>
+      Nouvelle conversation
+    </div>
+
+    <div class="side-item">
+      <i class="fa-solid fa-book-open"></i>
+      Base de connaissances
+    </div>
+
+    <div class="side-item">
+      <i class="fa-solid fa-graduation-cap"></i>
+      IEEE Student Life
+    </div>
+
+    <div class="side-divider"></div>
+
+    <div class="side-label">À propos</div>
+
+    <div class="side-item">
+      <i class="fa-solid fa-globe"></i>
+      IEEE International
+    </div>
+
+    <div class="side-item">
+      <i class="fa-solid fa-flag"></i>
+      IEEE Tunisia
+    </div>
+
+    <div class="side-item">
+      <i class="fa-solid fa-university"></i>
+      IEEE EPS
+    </div>
+
+    <div class="side-card">
+      <i class="fa-solid fa-lightbulb"></i>
+      <h3>Explore. Learn. Innovate.</h3>
+      <p>Votre assistant intelligent pour découvrir l'univers IEEE et accéder rapidement à ses connaissances.</p>
+    </div>
+
+    <div class="side-footer">
+      Powered by IEEE Community<br>
+      Knowledge Assistant © 2027
+    </div>
+  </aside>
+
+  <section class="main">
+
+    <header class="topbar">
+      <div class="top-title">
+        <h1>Assistant IEEE</h1>
+        <p>Votre compagnon pour explorer l'univers IEEE</p>
+      </div>
+
+      <div class="top-actions">
+        <div class="status">
+          <span class="status-dot" id="statusDot"></span>
+          <span id="etat">Connexion...</span>
+        </div>
+
+        <input
+          id="code"
+          class="code-input"
+          type="password"
+          placeholder="Code d'accès"
+          autocomplete="off"
+          aria-label="Code d'accès"
+        >
+
+        <button class="icon-button" id="clearChat" title="Nouvelle conversation" aria-label="Nouvelle conversation">
+          <i class="fa-solid fa-rotate-right"></i>
+        </button>
+      </div>
+    </header>
+
+    <main class="chat" id="fil">
+      <div class="chat-inner">
+
+        <div class="welcome" id="welcome">
+          <div class="welcome-logo">
+            <i class="fa-solid fa-atom"></i>
+          </div>
+
+          <h2>Welcome to <span>IEEE Assistant</span></h2>
+
+          <p>
+            Découvrez, apprenez et explorez tout ce qu'il faut savoir
+            sur l'IEEE, ses activités, ses sociétés et sa communauté étudiante.
+          </p>
+
+          <div class="suggestions">
+            <button class="suggestion" data-question="Qu'est-ce que l'IEEE et quelle est sa mission ?">
+              <i class="fa-solid fa-globe"></i>
+              <strong>Découvrir l'IEEE</strong>
+              <small>Histoire, mission et organisation</small>
+            </button>
+
+            <button class="suggestion" data-question="Comment devenir membre étudiant IEEE et quels sont les tarifs ?">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <strong>Adhésion étudiante</strong>
+              <small>Membership et avantages</small>
+            </button>
+
+            <button class="suggestion" data-question="Parle-moi des activités et des sociétés techniques IEEE.">
+              <i class="fa-solid fa-microchip"></i>
+              <strong>Sociétés techniques</strong>
+              <small>Computer, Robotics, PES...</small>
+            </button>
+
+            <button class="suggestion" data-question="Présente-moi IEEE EPS Student Branch et ses activités.">
+              <i class="fa-solid fa-users"></i>
+              <strong>IEEE EPS</strong>
+              <small>Branche, activités et événements</small>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <div class="input-area">
+      <div class="input-inner">
+        <form class="input-box" id="saisie">
+          <textarea
+            id="question"
+            placeholder="Posez votre question sur l'IEEE..."
+            rows="1"
+            required
+          ></textarea>
+
+          <button class="send" id="envoyer" type="submit" aria-label="Envoyer">
+            <i class="fa-solid fa-arrow-up"></i>
+          </button>
+        </form>
+
+        <div class="disclaimer">
+          <i class="fa-solid fa-shield-halved"></i>
+          IEEE Assistant · Les réponses peuvent contenir des erreurs, vérifiez les informations importantes.
+        </div>
+      </div>
+    </div>
+
+  </section>
+</div>
+
 <script>
-const fil = document.getElementById('fil'), form = document.getElementById('saisie');
-const question = document.getElementById('question'), bouton = document.getElementById('envoyer');
+const fil = document.getElementById('fil');
+const form = document.getElementById('saisie');
+const question = document.getElementById('question');
+const bouton = document.getElementById('envoyer');
 const historique = [];
 
 function bulle(role, texte) {
+  const inner = fil.querySelector('.chat-inner');
   const d = document.createElement('div');
-  d.className = 'msg ' + role; d.textContent = texte;
-  fil.appendChild(d); fil.scrollTop = fil.scrollHeight;
+  d.className = 'msg ' + role;
+  d.textContent = texte;
+  inner.appendChild(d);
+  fil.scrollTop = fil.scrollHeight;
   return d;
 }
 
 async function etat() {
+  const label = document.getElementById('etat');
+  const dot = document.getElementById('statusDot');
+
   try {
-    const h = await (await fetch('/api/health')).json();
-    document.getElementById('etat').textContent =
-      `version ${h.version} · ${h.modele} · ${h.modele_pret ? 'modèle prêt' : 'modèle absent'}` +
-      (h.rag ? ` · RAG ${h.embedding_pret ? 'prêt' : 'sans embedding'}` : '');
-  } catch { document.getElementById('etat').textContent = 'API injoignable'; }
+    const response = await fetch('/api/health');
+    if (!response.ok) throw new Error('API indisponible');
+
+    const h = await response.json();
+
+    label.textContent =
+      `${h.modele_pret ? 'Assistant opérationnel' : 'Modèle absent'}` +
+      (h.rag ? ` · RAG ${h.embedding_pret ? 'actif' : 'inactif'}` : '');
+
+    dot.classList.toggle('online', !!h.modele_pret);
+
+    if (!h.modele_pret) {
+      label.textContent = 'Modèle indisponible';
+    }
+  } catch {
+    label.textContent = 'API injoignable';
+    dot.classList.remove('online');
+  }
 }
 
-form.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const texte = question.value.trim();
-  if (!texte) return;
-  question.value = ''; bouton.disabled = true;
+async function envoyer(texte) {
+  texte = texte.trim();
+  if (!texte || bouton.disabled) return;
+
+  document.getElementById('welcome')?.remove();
+
+  question.value = '';
+  question.style.height = '30px';
+  bouton.disabled = true;
+
   historique.push({ role: 'user', content: texte });
   bulle('user', texte);
-  const sortie = bulle('assistant', '…');
+
+  const sortie = bulle('assistant', 'Réflexion en cours...');
   const debut = performance.now();
   let reponse = '';
+
   try {
     const r = await fetch('/api/chat', {
       method: 'POST',
-      headers: { 'content-type': 'application/json', 'x-access-code': document.getElementById('code').value },
-      body: JSON.stringify({ messages: historique.slice(-20) }),
+      headers: {
+        'content-type': 'application/json',
+        'x-access-code': document.getElementById('code').value
+      },
+      body: JSON.stringify({
+        messages: historique.slice(-20)
+      })
     });
+
     if (!r.ok) {
       let detail = '';
-      try { const d = (await r.json()).detail; detail = typeof d === 'string' ? d : ''; } catch {}
-      throw new Error(r.status === 401 ? "code d'accès invalide" : (detail || 'erreur ' + r.status));
+      try {
+        const d = await r.json();
+        detail = typeof d.detail === 'string' ? d.detail : '';
+      } catch {}
+
+      throw new Error(
+        r.status === 401
+          ? "Code d'accès invalide."
+          : detail || 'Erreur ' + r.status
+      );
     }
+
     let sources = [];
-    try { sources = JSON.parse(r.headers.get('x-sources') || '[]'); } catch {}
-    const lecteur = r.body.getReader(), decodeur = new TextDecoder();
+    try {
+      sources = JSON.parse(r.headers.get('x-sources') || '[]');
+    } catch {}
+
+    if (!r.body) throw new Error('Réponse vide du serveur.');
+
+    const lecteur = r.body.getReader();
+    const decodeur = new TextDecoder();
+
     for (;;) {
       const { done, value } = await lecteur.read();
       if (done) break;
+
       reponse += decodeur.decode(value, { stream: true });
-      sortie.textContent = reponse; fil.scrollTop = fil.scrollHeight;
+      sortie.textContent = reponse;
+      fil.scrollTop = fil.scrollHeight;
     }
+
+    reponse += decodeur.decode();
+
+    sortie.textContent = reponse || 'Aucune réponse reçue.';
     historique.push({ role: 'assistant', content: reponse });
-    const s = (performance.now() - debut) / 1000;
-    const m = document.createElement('div');
-    m.className = 'mesure';
-    m.textContent = `${s.toFixed(1)} s · ${(reponse.length / s).toFixed(0)} caractères/s`;
-    fil.appendChild(m);
+
+    const duree = (performance.now() - debut) / 1000;
+
+    const mesure = document.createElement('div');
+    mesure.className = 'mesure';
+    mesure.textContent =
+      `${duree.toFixed(1)} s · ${reponse.length} caractères`;
+    sortie.after(mesure);
+
     if (sources.length) {
       const src = document.createElement('div');
       src.className = 'sources';
       src.append('Sources : ');
+
       for (const p of sources) {
-        const e = document.createElement('span');
-        e.textContent = `[${p.numero}] ${p.theme} (${p.score.toFixed(2)})`;
-        e.title = p.texte;
-        src.appendChild(e);
+        const element = document.createElement('span');
+        element.textContent = `[${p.numero}] ${p.theme} (${Number(p.score).toFixed(2)})`;
+        element.title = p.texte || '';
+        src.appendChild(element);
       }
-      fil.appendChild(src); fil.scrollTop = fil.scrollHeight;
+
+      mesure.after(src);
     }
+
   } catch (err) {
-    sortie.textContent = 'Échec : ' + err.message;
-    historique.pop();
+    sortie.textContent = '⚠️ ' + err.message;
+    if (historique.at(-1)?.role === 'user') historique.pop();
+  } finally {
+    bouton.disabled = false;
+    question.focus();
+    fil.scrollTop = fil.scrollHeight;
   }
-  bouton.disabled = false; question.focus();
+}
+
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  envoyer(question.value);
 });
+
 question.addEventListener('keydown', (e) => {
-  if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); }
+  if (e.key === 'Enter' && !e.shiftKey) {
+    e.preventDefault();
+    form.requestSubmit();
+  }
 });
-bulle('assistant', "Bonjour ! Je réponds à vos questions sur l'IEEE. Saisissez votre code d'accès en haut à droite, puis posez votre question.");
-etat(); setInterval(etat, 15000);
+
+question.addEventListener('input', () => {
+  question.style.height = '30px';
+  question.style.height = Math.min(question.scrollHeight, 130) + 'px';
+});
+
+document.querySelectorAll('.suggestion').forEach(btn => {
+  btn.addEventListener('click', () => {
+    envoyer(btn.dataset.question);
+  });
+});
+
+document.getElementById('clearChat').addEventListener('click', () => {
+  historique.length = 0;
+
+  const inner = fil.querySelector('.chat-inner');
+  inner.innerHTML = `
+    <div class="welcome" id="welcome">
+      <div class="welcome-logo">
+        <i class="fa-solid fa-atom"></i>
+      </div>
+      <h2>Welcome to <span>IEEE Assistant</span></h2>
+      <p>Découvrez, apprenez et explorez tout ce qu'il faut savoir sur l'IEEE, ses activités, ses sociétés et sa communauté étudiante.</p>
+      <div class="suggestions">
+        <button class="suggestion" data-question="Qu'est-ce que l'IEEE et quelle est sa mission ?">
+          <i class="fa-solid fa-globe"></i><strong>Découvrir l'IEEE</strong><small>Histoire, mission et organisation</small>
+        </button>
+        <button class="suggestion" data-question="Comment devenir membre étudiant IEEE et quels sont les tarifs ?">
+          <i class="fa-solid fa-graduation-cap"></i><strong>Adhésion étudiante</strong><small>Membership et avantages</small>
+        </button>
+        <button class="suggestion" data-question="Parle-moi des activités et des sociétés techniques IEEE.">
+          <i class="fa-solid fa-microchip"></i><strong>Sociétés techniques</strong><small>Computer, Robotics, PES...</small>
+        </button>
+        <button class="suggestion" data-question="Présente-moi IEEE EPS Student Branch et ses activités.">
+          <i class="fa-solid fa-users"></i><strong>IEEE EPS</strong><small>Branche, activités et événements</small>
+        </button>
+      </div>
+    </div>
+  `;
+
+  document.querySelectorAll('.suggestion').forEach(btn => {
+    btn.addEventListener('click', () => envoyer(btn.dataset.question));
+  });
+});
+
+etat();
+setInterval(etat, 15000);
 </script>
 </body>
 </html>
