@@ -704,14 +704,10 @@ async function etat() {
     const h = await response.json();
 
     label.textContent =
-      `${h.modele_pret ? 'Assistant opérationnel' : 'Modèle absent'}` +
-      (h.rag ? ` · RAG ${h.embedding_pret ? 'actif' : 'inactif'}` : '');
+      `version ${h.version} · ${h.modele} · ${h.modele_pret ? 'modèle prêt' : 'modèle absent'}` +
+      (h.rag ? ` · ${h.embedding_pret ? 'RAG prêt' : 'RAG sans embedding'}` : '');
 
     dot.classList.toggle('online', !!h.modele_pret);
-
-    if (!h.modele_pret) {
-      label.textContent = 'Modèle indisponible';
-    }
   } catch {
     label.textContent = 'API injoignable';
     dot.classList.remove('online');
@@ -790,7 +786,7 @@ async function envoyer(texte) {
     const mesure = document.createElement('div');
     mesure.className = 'mesure';
     mesure.textContent =
-      `${duree.toFixed(1)} s · ${reponse.length} caractères`;
+      `${duree.toFixed(1)} s · ${reponse.length} caractères · ${r.headers.get('x-modele') || ''}`;
     sortie.after(mesure);
 
     if (sources.length) {
