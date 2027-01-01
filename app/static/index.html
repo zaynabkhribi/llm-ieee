@@ -8,7 +8,7 @@
   :root { color-scheme: light dark; --bord: #8884; --accent: #00629b; }
   * { box-sizing: border-box; }
   body { margin: 0; font: 16px/1.5 system-ui, sans-serif; display: flex; flex-direction: column; height: 100vh; }
-  header { padding: 12px 16px; border-bottom: 1px solid var(--bord); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  header { padding: 12px 16px; border-bottom: 1px solid var(--bord); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; background: #00629b; color: #fff; }
   header h1 { font-size: 18px; margin: 0; flex: 1; }
   #etat { font-size: 13px; opacity: .8; }
   #code { width: 150px; }
@@ -28,7 +28,7 @@
 </head>
 <body>
 <header>
-  <h1><small>tout sur l'IEEE</small></h1>
+  <h1>Assistant IEEE <small>tout sur l'IEEE</small></h1>
   <span id="etat">connexion…</span>
   <input id="code" type="password" placeholder="Code d'accès" autocomplete="off">
 </header>
