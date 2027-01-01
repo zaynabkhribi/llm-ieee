@@ -16,3 +16,7 @@ Réponse signée v2 :
 <img width="958" height="476" alt="image" src="https://github.com/user-attachments/assets/462bdb70-9e9c-489f-abdb-f307ffa0df2d" />
 
 Après un commit sans toucher à deploy/modele.env, le modèle en service était :
+
+<img width="959" height="477" alt="image" src="https://github.com/user-attachments/assets/79f65f66-0d90-4d3d-a16b-4534cace8ca6" />
+
+Le pipeline relit deploy/modele.env et écrase la bascule faite à la main. En production, on préfère la bascule par commit, car elle est tracée, testée, reproductible et facile à annuler.
