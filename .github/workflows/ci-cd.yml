@@ -32,7 +32,7 @@ jobs:
           docker push $IMAGE
           echo "IMAGE=$IMAGE" >> $GITHUB_ENV
       - name: Déployer le modèle décrit dans deploy/modele.env
-        run: bash deploy/deployer_modele.sh
+        run: bash deploy/modele.sh
       - name: Déployer la nouvelle version
         run: |
           cp docker-compose.yml /opt/llm/docker-compose.yml
