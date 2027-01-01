@@ -127,3 +127,5 @@ La section IEEE Tunisie compte plus de 50 branches étudiantes.
 La 13e édition du congrès TSYP a eu lieu du 22 au 24 décembre 2025 à Yasmine Hammamet.
 
 La 14e édition du congrès TSYP était prévue les 14 et 15 décembre 2026 à Yasmine Hammamet, avec la branche étudiante IEEE INSAT comme hôte.
+
+IEEE Entrepreneurship est une initiative de l'IEEE qui encourage l'innovation et l'entrepreneuriat technologique en accompagnant les ingénieurs et les chercheurs dans la création et le développement de leurs startups
