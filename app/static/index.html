@@ -786,7 +786,7 @@ async function envoyer(texte) {
     const mesure = document.createElement('div');
     mesure.className = 'mesure';
     mesure.textContent =
-      `${duree.toFixed(1)} s · ${reponse.length} caractères · ${r.headers.get('x-modele') || ''}`;
+      `${duree.toFixed(1)} s · ${(reponse.length / duree).toFixed(0)} caractères/s · ${r.headers.get('x-modele') || ''}`;
     sortie.after(mesure);
 
     if (sources.length) {
